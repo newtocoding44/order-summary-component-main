@@ -1,0 +1,120 @@
+body {
+  background-image: url('./images/pattern-background-desktop.svg');
+  background-position: top center;
+  background-color: lightblue;
+  background-repeat: no-repeat;
+  font-family: 'Red Hat Display', sans-serif;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-image: url('./images/pattern-background-mobile.svg');
+  }
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: 450px;
+  border-radius: 20px;
+  background: white;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 40px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  }
+
+.card-img {
+  width: 100%;
+  height: 200px;
+  display: block;
+  object-fit: cover;
+}
+
+h1 {
+  color: hsl(223, 47%, 23%);
+  font-weight: 800;
+  margin: 20px;
+}
+
+.text {
+  color:hsl(224, 23%, 55%);
+  font-weight: 400;
+  margin: 20px;
+}
+
+div a {
+  font-weight: 800;
+}
+
+.plan {
+  background-color: hsl(220, 23%, 97%);
+  padding: 20px 30px;
+  border-radius: 20px;
+  box-sizing: border-box;
+  text-align: left;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.plan-details {
+  margin-left: 16px;
+  flex: 1;
+}
+
+.plan-details p {
+  margin: 5px;
+}
+
+.annual-plan {
+  color:hsl(223, 47%, 23%);
+  font-weight: 800;
+}
+
+.price {
+  color: hsl(224, 23%, 55%);
+  font-weight: 400;
+  
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+button {
+    background-color: hsl(245, 75%, 52%);
+    border: none;
+    color: white;
+    letter-spacing: 1px;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    margin: 0 auto;
+    display: block;
+    box-shadow: 0 10px 16px 0 rgba(100, 143, 236, 0.6);
+    margin: 30px auto;
+}
+
+.order {
+  color: hsl(223, 47%, 23%);
+  font-weight: bold;
+  text-align: center;
+  font-size: 16px;
+}
+
+footer {
+    text-align: center;
+}
